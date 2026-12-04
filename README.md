@@ -25,4 +25,4 @@
 Ready to upgrade your gameplay? Head over to the [Releases](../../releases) page to download the latest version of the trainer and stratagem macro. 
 
 > **Disclaimer:** Use trainers and macros responsibly, especially in online or public lobbies, to ensure a fair and fun environment for all players.
-         
+          
